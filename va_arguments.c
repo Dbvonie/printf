@@ -6,7 +6,7 @@
 /*   By: meel-bar <meel-bar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/26 16:20:05 by meel-bar          #+#    #+#             */
-/*   Updated: 2026/12/27 16:53:34 by meel-bar         ###   ########.fr       */
+/*   Updated: 2026/12/27 19:23:17 by meel-bar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ static int	ft_print_pointer(va_list argptr)
 	int			count;
 
 	address = (uintptr_t)va_arg(argptr, void *);
+	if (address == 0)
+		return (ft_putstr("(nil)"));
 	count = ft_putstr("0x");
 	count = count + ft_puthexXa(address, 'x');
 	return (count);
