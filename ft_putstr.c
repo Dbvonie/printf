@@ -6,7 +6,7 @@
 /*   By: meel-bar <meel-bar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 13:58:06 by meel-bar          #+#    #+#             */
-/*   Updated: 2026/12/27 14:08:45 by meel-bar         ###   ########.fr       */
+/*   Updated: 2026/12/27 19:05:36 by meel-bar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ int	ft_putstr(char *str)
 	int	i;
 
 	i = 0;
+    if (!str)
+        return (ft_putstr("(null)"));
 	while (str[i])
 	{
 		write(1, &str[i], 1);
