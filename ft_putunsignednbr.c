@@ -6,23 +6,23 @@
 /*   By: meel-bar <meel-bar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 15:53:33 by meel-bar          #+#    #+#             */
-/*   Updated: 2026/12/27 16:54:53 by meel-bar         ###   ########.fr       */
+/*   Updated: 2026/12/27 19:35:43 by meel-bar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int ft_putunsignednbr(unsigned int n)
+int	ft_putunsignednbr(unsigned int n)
 {
-    int count;
+	int	count;
 
-    count = 0;
-    if (n > 9)
-    {
-        count = count + ft_putunsignednbr(n / 10);
-        count = count + ft_putunsignednbr(n % 10);
-    }
-    else
-        count = count + ft_putchar(n + '0');
-    return (count);
+	count = 0;
+	if (n > 9)
+	{
+		count = count + ft_putunsignednbr(n / 10);
+		count = count + ft_putunsignednbr(n % 10);
+	}
+	else
+		count = count + ft_putchar(n + '0');
+	return (count);
 }
