@@ -6,13 +6,13 @@
 /*   By: meel-bar <meel-bar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 16:13:12 by meel-bar          #+#    #+#             */
-/*   Updated: 2026/12/27 16:54:11 by meel-bar         ###   ########.fr       */
+/*   Updated: 2026/12/27 18:34:16 by meel-bar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int ft_puthexXa(unsigned int hexa, char type)
+int ft_puthexXa(uintptr_t hexa, char type)
 {
     int count;
     char *hex = "0123456789abcdef";
