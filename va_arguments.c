@@ -6,7 +6,7 @@
 /*   By: meel-bar <meel-bar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/26 16:20:05 by meel-bar          #+#    #+#             */
-/*   Updated: 2026/12/26 16:32:33 by meel-bar         ###   ########.fr       */
+/*   Updated: 2026/12/27 16:53:34 by meel-bar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ static int	ft_print_pointer(va_list argptr)
 
 	address = (uintptr_t)va_arg(argptr, void *);
 	count = ft_putstr("0x");
-	count = count + ft_puthax(address, 'x');
+	count = count + ft_puthexXa(address, 'x');
 	return (count);
 }
 
@@ -34,7 +34,8 @@ int	va_arguments(char type, va_list argptr)
 	else if (type == 'u')
 		return (ft_putunsignednbr(va_arg(argptr, unsigned int)));
 	else if (type == 'x' || type == 'X')
-		return (ft_puthax(va_arg(argptr, unsigned int), type));
+		return (ft_puthexXa(va_arg(argptr, unsigned int), type));
 	else if (type == 'p')
 		return (ft_print_pointer(argptr));
+	return (0);
 }

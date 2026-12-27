@@ -6,7 +6,7 @@
 /*   By: meel-bar <meel-bar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 16:13:12 by meel-bar          #+#    #+#             */
-/*   Updated: 2026/12/27 16:21:50 by meel-bar         ###   ########.fr       */
+/*   Updated: 2026/12/27 16:54:11 by meel-bar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,11 +32,4 @@ int ft_puthexXa(unsigned int hexa, char type)
             count += ft_putchar(HEX[hexa]);
     }
     return (count);
-}
-
-int main(void)
-{
-    int result = ft_puthexXa(255, 'X');
-    printf("count of num written is : %d", result);
-    return 0;
 }

@@ -6,7 +6,7 @@
 /*   By: meel-bar <meel-bar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 17:32:08 by meel-bar          #+#    #+#             */
-/*   Updated: 2026/12/27 15:40:16 by meel-bar         ###   ########.fr       */
+/*   Updated: 2026/12/27 16:44:38 by meel-bar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,5 +24,7 @@ int ft_putchar(char c);
 int	va_arguments(char type, va_list argptr);
 int	ft_putstr(char *str);
 int ft_putnbr(int n);
+int ft_putunsignednbr(unsigned int n);
+int ft_puthexXa(unsigned int hexa, char type);
 
 #endif

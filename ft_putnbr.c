@@ -6,7 +6,7 @@
 /*   By: meel-bar <meel-bar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 14:11:23 by meel-bar          #+#    #+#             */
-/*   Updated: 2026/12/27 15:49:53 by meel-bar         ###   ########.fr       */
+/*   Updated: 2026/12/27 16:54:45 by meel-bar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,11 +30,4 @@ int ft_putnbr(int n)
     else
         count = count + ft_putchar(n + '0');
     return (count);
-}
-
-int main(void)
-{
-    int result = ft_putnbr(1337);
-    printf("count of num written is : %d", result);
-    return 0;
 }
