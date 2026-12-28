@@ -155,48 +155,6 @@ Each printing function returns the number of characters it has written. These va
 | `ft_puthexa()` | Prints hexadecimal numbers in lowercase or uppercase. |
 | `ft_print_pointer()` | Retrieves and prints pointer addresses in hexadecimal format. |
 
-### Conversion algorithms
-
-**Decimal conversion**
-
-The decimal printing functions use recursion to separate a number into individual digits.
-
-The number is divided by 10 to obtain its preceding digits, while the remainder gives the last digit. The digits are then printed in the correct order by returning through the recursive calls.
-
-For signed integers, negative values are handled separately by printing the minus sign before converting the number. The minimum integer value is handled as a special case to avoid integer overflow.
-
-**Hexadecimal conversion**
-
-The hexadecimal printing function uses recursion with base 16 instead of base 10.
-
-It divides the number by 16 until the remaining value is smaller than 16. A character lookup table is then used to convert each remainder into its corresponding hexadecimal digit.
-
-Two lookup tables are used to support both lowercase (`%x`) and uppercase (`%X`) output.
-
-**Pointer conversion**
-
-Pointer arguments are retrieved as `void *` and converted to `uintptr_t` to represent the address as an integer suitable for hexadecimal conversion.
-
-The address is printed with the `0x` prefix. A NULL pointer is handled separately.
-
-### Data structures
-
-This implementation does not require complex data structures such as arrays of nodes, linked lists, or trees.
-
-Instead, it mainly relies on:
-
-- A `va_list` variable to access the variadic arguments.
-- Character arrays represented by pointers to string literals, used as hexadecimal lookup tables.
-- Integer variables to track the current position in the format string and the number of characters printed.
-
-The recursive conversion functions use the function call stack to keep track of intermediate values until the digits can be printed in the correct order.
-
-### Technical choices
-
-The implementation uses recursion for decimal and hexadecimal conversion because it allows numbers to be decomposed into individual digits while preserving their correct output order.
-
-The use of separate printing functions keeps the implementation modular, making each conversion easier to understand, test, and maintain.
-
 # Resources
 
 The following resources helped me understand the concepts behind this project:
@@ -207,10 +165,9 @@ The following resources helped me understand the concepts behind this project:
 
 ### AI Usage
 
-AI was used as a learning and debugging assistant throughout this project.
+I used AI to help me **understand**, not to write the project for me.
 
-It helped me understand variadic functions, the behavior of format specifiers, pointer handling, hexadecimal conversion, and return-value management.
+- To explain concepts I was stuck on.
+- To help me organize these notes into this README.
 
-It was also used to clarify compilation errors and review specific implementation concepts.
-
-The implementation and testing of the project were carried out as part of my own learning process.
+The code of this project was written and tested by me.
